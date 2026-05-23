@@ -1,0 +1,31 @@
+export const mockCategories = [
+  { categoryId: 1, category: 'Lácteos',            active: true },
+  { categoryId: 2, category: 'Bebidas',             active: true },
+  { categoryId: 3, category: 'Abarrotes',           active: true },
+  { categoryId: 4, category: 'Carnes',              active: true },
+  { categoryId: 5, category: 'Frutas y verduras',   active: true },
+  { categoryId: 6, category: 'Limpieza',            active: true },
+]
+
+export const mockProducts = [
+  { productId: 1,  name: 'Leche Gloria 1L',          categoryId: 1, price: 4.50,  stock: 120, active: true,  category: { categoryId: 1, category: 'Lácteos' } },
+  { productId: 2,  name: 'Yogurt Frutado 500g',       categoryId: 1, price: 3.20,  stock: 80,  active: true,  category: { categoryId: 1, category: 'Lácteos' } },
+  { productId: 3,  name: 'Queso Fresco 250g',         categoryId: 1, price: 6.80,  stock: 45,  active: true,  category: { categoryId: 1, category: 'Lácteos' } },
+  { productId: 4,  name: 'Mantequilla 200g',          categoryId: 1, price: 5.50,  stock: 30,  active: false, category: { categoryId: 1, category: 'Lácteos' } },
+  { productId: 5,  name: 'Agua San Luis 600ml',       categoryId: 2, price: 1.00,  stock: 200, active: true,  category: { categoryId: 2, category: 'Bebidas' } },
+  { productId: 6,  name: 'Inca Kola 1.5L',            categoryId: 2, price: 5.00,  stock: 90,  active: true,  category: { categoryId: 2, category: 'Bebidas' } },
+  { productId: 7,  name: 'Coca Cola 500ml',           categoryId: 2, price: 3.50,  stock: 110, active: true,  category: { categoryId: 2, category: 'Bebidas' } },
+  { productId: 8,  name: 'Jugo Pulp Naranja 500ml',   categoryId: 2, price: 4.20,  stock: 60,  active: true,  category: { categoryId: 2, category: 'Bebidas' } },
+  { productId: 9,  name: 'Arroz Extra 1kg',           categoryId: 3, price: 3.80,  stock: 300, active: true,  category: { categoryId: 3, category: 'Abarrotes' } },
+  { productId: 10, name: 'Azúcar Rubia 1kg',          categoryId: 3, price: 3.20,  stock: 250, active: true,  category: { categoryId: 3, category: 'Abarrotes' } },
+  { productId: 11, name: 'Aceite Primor 1L',          categoryId: 3, price: 9.50,  stock: 150, active: true,  category: { categoryId: 3, category: 'Abarrotes' } },
+  { productId: 12, name: 'Fideos Don Vittorio 500g',  categoryId: 3, price: 2.90,  stock: 180, active: true,  category: { categoryId: 3, category: 'Abarrotes' } },
+  { productId: 13, name: 'Pollo Entero kg',           categoryId: 4, price: 10.50, stock: 40,  active: true,  category: { categoryId: 4, category: 'Carnes' } },
+  { productId: 14, name: 'Carne de Res kg',           categoryId: 4, price: 28.00, stock: 25,  active: true,  category: { categoryId: 4, category: 'Carnes' } },
+  { productId: 15, name: 'Chorizo Riko 250g',         categoryId: 4, price: 7.80,  stock: 35,  active: false, category: { categoryId: 4, category: 'Carnes' } },
+  { productId: 16, name: 'Manzana Red x kg',          categoryId: 5, price: 5.50,  stock: 70,  active: true,  category: { categoryId: 5, category: 'Frutas y verduras' } },
+  { productId: 17, name: 'Plátano de Isla x kg',      categoryId: 5, price: 2.80,  stock: 90,  active: true,  category: { categoryId: 5, category: 'Frutas y verduras' } },
+  { productId: 18, name: 'Tomate x kg',               categoryId: 5, price: 3.00,  stock: 55,  active: true,  category: { categoryId: 5, category: 'Frutas y verduras' } },
+  { productId: 19, name: 'Detergente Ariel 500g',     categoryId: 6, price: 8.50,  stock: 60,  active: true,  category: { categoryId: 6, category: 'Limpieza' } },
+  { productId: 20, name: 'Lejía Clorox 500ml',        categoryId: 6, price: 4.20,  stock: 80,  active: true,  category: { categoryId: 6, category: 'Limpieza' } },
+]
